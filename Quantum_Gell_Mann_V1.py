@@ -211,9 +211,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -2507,17 +2507,17 @@ NLL kombinacije i Brier stanja: niže je bolje.
 loto7_4736_k99.csv
 Validacija: NLL 16.567592 | Brier stanja 0.902967 | kola 710
 Test: NLL 16.550550 | Brier stanja 0.897570 | kola 711
-NEXT: 03 07 09 25 31 34 37
+NEXT: 03 x 09 y 31 z 37
 
 loto7_4736_k99_loto_2990.csv
 Validacija: NLL 16.548674 | Brier stanja 0.904823 | kola 448
 Test: NLL 16.563856 | Brier stanja 0.906953 | kola 449
-NEXT: 07 08 09 12 23 24 26
+NEXT: 07 x 09 y 23 z 26
 
 loto7_4736_k99_loto_plus_1746.csv
 Validacija: NLL 16.561032 | Brier stanja 0.897988 | kola 262
 Test: NLL 16.543572 | Brier stanja 0.911522 | kola 262
-NEXT: 01 02 04 08 18 19 30
+NEXT: 01 x 04 y 18 z 30
 """
 
 
